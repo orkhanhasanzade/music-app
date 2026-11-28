@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Mənim Musiqi Tətbiqim</string>
+    <string name="nav_home">Ana səhifə</string>
+    <string name="nav_search">Axtarış</string>
+    <string name="nav_library">Kitabxana</string>
+    <string name="nav_settings">Tənzimləmələr</string>
+
+    <string name="settings_title">Tənzimləmələr</string>
+    <string name="settings_appearance">Görünüş</string>
+    <string name="settings_dark_mode">Qaranlıq rejim</string>
+    <string name="settings_dark_mode_desc">Tətbiq üçün qaranlıq mövzunu aktiv edin</string>
+
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_desc">Tətbiqin dilini seçin</string>
+    <string name="lang_english">İngilis dili (English)</string>
+    <string name="lang_azerbaijani">Azərbaycan dili</string>
+
+    <string name="section_trending">Ən məşhur mahnılar</string>
+    <string name="section_genres">Janrlar</string>
+
+    <string name="create_playlist">Pley-list yarat</string>
+    <string name="playlist_name">Pley-list adı</string>
+    <string name="playlist_desc">Təsvir (istəyə bağlı)</string>
+    <string name="cancel">Ləğv et</string>
+    <string name="create">Yarat</string>
+    <string name="no_playlists">Hələ pley-list yaradılmayıb</string>
+    <string name="create_first_playlist">İlk pley-listinizi yaradın</string>
+    <string name="delete_playlist">Pley-listi sil</string>
+    <string name="songs_count">%d mahnı</string>
+
+    <string name="add_to_playlist">Pley-listə əlavə et</string>
+    <string name="select_playlist">Pley-list seçin</string>
+    <string name="song_added_to_playlist">%1$s pley-listinə əlavə olundu</string>
+    <string name="song_already_in_playlist">Mahnı artıq %1$s pley-listindədir</string>
+
+    <string name="search_placeholder">Mahnı və ya müğənni axtarın…</string>
+    <string name="loading_songs">Deezer-dən mahnılar yüklənir…</string>
+    <string name="retry">Yenidən cəhd edin</string>
+    <string name="no_songs_found">\'%1$s\' üçün heç bir mahnı tapılmadı</string>
+    <string name="unknown_title">Məlum olmayan mahnı</string>
+    <string name="unknown_artist">Məlum olmayan müğənni</string>
+</resources>
